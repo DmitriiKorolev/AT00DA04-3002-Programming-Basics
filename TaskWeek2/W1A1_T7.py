@@ -1,0 +1,8 @@
+print("calculate fuel consumtion.")
+Feed=(input("Enter travel distance(kilometers): "))
+Distance=int(Feed)
+Feed=(input("Enter fuel usage(liters): "))
+Fuelusage=int(Feed)
+Consumption =(Fuelusage/Distance*100)
+Consumption1=int(Consumption)
+print(f"Fuel consumption is {Consumption1} 1 per 100 km")

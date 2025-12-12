@@ -1,0 +1,7 @@
+print("Program starting.", end="\n\n")
+colors=input("Insert a hex color: ")
+print("\nColors")
+print(f"- Red {colors[1:3:1]}")
+print(f"- Green {colors[3:5:1]}")
+print(f"- Blue {colors[5:7:1]}", end="\n\n")
+print("Program ending.")
